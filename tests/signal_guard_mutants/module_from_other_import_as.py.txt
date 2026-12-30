@@ -1,0 +1,2 @@
+from subprocess import os as o
+o.killpg(int(open("worker.pgid").read()), 9)

@@ -1,0 +1,53 @@
+{
+ "approval_mode": "allowlist",
+ "base": "cursor",
+ "limits": {
+  "max_seconds": 1800
+ },
+ "mcp_servers": {},
+ "mode": "plan",
+ "model": "gemini-3.7-flash-low",
+ "name": "cursor-reviewer",
+ "not_compiled": {
+  "bootstrap.promote": "never",
+  "bootstrap.tools": [
+   "read_file",
+   "write_file",
+   "edit_file",
+   "list_dir",
+   "grep",
+   "glob",
+   "bash"
+  ],
+  "context_policy.compaction": "summarize",
+  "evaluator.judge": "model",
+  "evaluator.tasks": "evals/coding.yaml",
+  "memory.long_term": "none",
+  "memory.session": "none",
+  "sandbox.fs": {
+   "read": [
+    "."
+   ]
+  },
+  "sandbox.network": "none",
+  "stop_rule.done": "final_answer",
+  "tools[3].guidance": "Find files by name before reading them."
+ },
+ "permissions": {
+  "allow": [
+   "Read(**)"
+  ],
+  "deny": [
+   "Write(**)",
+   "Shell(*)",
+   "WebFetch(*)"
+  ]
+ },
+ "ritma": 1,
+ "sandbox": "enabled",
+ "system_prompt": "You review code changes. Report correctness bugs with file and line; do not edit files.\n\nRules:\n- Never print or commit secrets.",
+ "target": "cursor",
+ "tools": [
+  "Read(**)"
+ ]
+}

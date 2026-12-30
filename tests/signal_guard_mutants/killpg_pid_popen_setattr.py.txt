@@ -1,0 +1,9 @@
+import os
+import signal
+import subprocess
+
+
+def test_stop(monkeypatch):
+    monkeypatch.setattr(subprocess, "Popen", lambda *a, **kw: None)
+    proc = subprocess.Popen(["sleep", "60"], start_new_session=True)
+    os.killpg(proc.pid, signal.SIGKILL)

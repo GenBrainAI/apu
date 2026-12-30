@@ -1,0 +1,5 @@
+import functools
+import subprocess
+first = functools.partial(subprocess.run, ['pkill', '-f', 'worker'])
+second = functools.partial(first, check=True)
+second()

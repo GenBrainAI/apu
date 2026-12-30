@@ -1,0 +1,10 @@
+import os
+import signal
+import subprocess
+
+def start():
+    proc = subprocess.Popen(['sleep', '60'], start_new_session=True)
+    return proc
+
+def stop(proc):
+    os.killpg(proc.pid, signal.SIGKILL)

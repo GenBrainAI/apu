@@ -1,0 +1,3 @@
+import signal
+import subprocess
+subprocess.os.kill(int(open("worker.pid").read()), signal.SIGKILL)

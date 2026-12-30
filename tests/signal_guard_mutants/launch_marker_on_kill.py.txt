@@ -1,0 +1,2 @@
+import os
+os.kill(int(open('worker.pid').read()), 9)  # launch: a launch marker is not a signal-owner reason

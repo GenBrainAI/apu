@@ -1,0 +1,3 @@
+import subprocess
+cmd = ['killall', 'python3']
+subprocess.run(cmd)

@@ -1,0 +1,70 @@
+{
+ "approval_policy": "never",
+ "base": "codex",
+ "config": {
+  "model_reasoning_effort": "high",
+  "web_search": "disabled"
+ },
+ "disabled_features": [
+  "apps",
+  "browser_use",
+  "browser_use_external",
+  "computer_use",
+  "goals",
+  "image_generation",
+  "multi_agent",
+  "plugins",
+  "remote_plugin",
+  "skill_mcp_dependency_install",
+  "skill_search",
+  "sleep_tool",
+  "tool_suggest",
+  "view_image"
+ ],
+ "limits": {
+  "max_seconds": 1800
+ },
+ "mcp_servers": {},
+ "model": "gpt-5.6-luna",
+ "name": "codex-reviewer",
+ "not_compiled": {
+  "bootstrap.promote": "never",
+  "bootstrap.tools": [
+   "read_file",
+   "write_file",
+   "edit_file",
+   "list_dir",
+   "grep",
+   "glob",
+   "bash"
+  ],
+  "context_policy.compaction": "summarize",
+  "evaluator.judge": "model",
+  "evaluator.tasks": "evals/coding.yaml",
+  "memory.long_term": "none",
+  "memory.session": "none",
+  "sandbox.fs": {
+   "read": [
+    "."
+   ]
+  },
+  "sandbox.network": "none",
+  "stop_rule.done": "final_answer",
+  "tools[3].guidance": "Find files by name before reading them.",
+  "tools[4].guidance": "Read-only commands only, such as git diff and rg."
+ },
+ "ritma": 1,
+ "sandbox_mode": "read-only",
+ "scaffold_tools": [
+  "exec",
+  "wait",
+  "request_user_input"
+ ],
+ "system_prompt": "You review code changes. Report correctness bugs with file and line; do not edit files.\n\nRules:\n- Never print or commit secrets.",
+ "target": "codex",
+ "tools": [
+  "apply_patch",
+  "exec_command",
+  "write_stdin"
+ ]
+}

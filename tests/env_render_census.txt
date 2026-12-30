@@ -1,0 +1,54 @@
+# path::function of each env-passing or child-pytest start (the static scans in
+# tools/env_start_scan.py). Written by python3 tools/env_render_sweep.py --update-list
+# after a passing sweep of the whole suite; tests/test_env_render_sweep.py fails when the
+# scans and this differ.
+tests/integration/g032_ambiguous.py::scenario
+tests/integration/g032_crash.py::launch
+tests/integration/g032_fanout_race.py::launch
+tests/integration/g032_installed_joint.py::launch
+tests/integration/g032_joint.py::launch
+tests/integration/g032_real_model.py::launch
+tests/integration/g032_rolling.py::launch
+tests/test_build_workspace.py::bare_repo
+tests/test_cli_alias.py::run_cli
+tests/test_cli_goal_add_mount.py::_run
+tests/test_cli_redact_argv.py::_apu
+tests/test_cli_server_mount.py::_run
+tests/test_cloud_place_fakecloud.py::bare_repo
+tests/test_codex_harness.py::bare_repo
+tests/test_cooperative_cleanup_models.py::execute
+tests/test_encoding.py::test_invalid_utf8_cli
+tests/test_fetch.py::git
+tests/test_fetch.py::test_cli_second_fetch_reports_hit_and_time
+tests/test_fix_harness_child_on_interrupt.py::_sigint_alone_stops_child
+tests/test_fix_harness_child_on_interrupt.py::spec_file
+tests/test_fix_harness_group.py::spec_file
+tests/test_fix_harness_group.py::start_apu
+tests/test_fix_harness_group_kill.py::spec_dict
+tests/test_fix_harness_group_kill.py::test_apu_run_stopped_by_hangup_or_sigterm_ends_claude_and_what_it_started
+tests/test_fix_harness_group_record.py::spec_with_repo
+tests/test_fix_harness_killpg_eperm.py::_spec
+tests/test_fix_harness_killpg_eperm.py::test_apu_run_stopped_by_a_signal_stops_cleanly_not_with_a_permission_traceback
+tests/test_fix_run_ctrl_c.py::_ctrl_c
+tests/test_fix_run_ctrl_c.py::_spec
+tests/test_fix_run_tempdir.py::spec_with_repo
+tests/test_fix_run_tempdir.py::test_cli_run_leaves_no_work_dir
+tests/test_fix_work_sigterm.py::spec_with_repo
+tests/test_fix_worker_sigterm.py::worker_session
+tests/test_harness_env.py::test_harness_child_drops_only_parent_claude_session_environment
+tests/test_harness_stdin.py::test_harness_finishes_while_apus_stdin_is_an_open_pipe
+tests/test_integration_g032_crash.py::test_a_sigkilled_crash_script_leaves_none_of_its_processes
+tests/test_mixed_fleet.py::worker
+tests/test_product_start_env.py::probe
+tests/test_quiet_start.py::_fail_inside_handling
+tests/test_readme_journey.py::sh
+tests/test_repo_helpers_hide_env.py::_run
+tests/test_run.py::bare_repo
+tests/test_run.py::test_refresh_picks_up_a_new_commit
+tests/test_send.py::bare_repo
+tests/test_send_wiring.py::bare_repo
+tests/test_subscription_token.py::run_apu
+tests/test_suite_never_writes_home_cache.py::_child
+tests/test_supervise_assert_hides_env.py::_run
+tests/test_windows_collect.py::collect
+tests/test_worker_stop_signal.py::test_killed_worker_is_not_running_and_stop_is_harmless

@@ -1,0 +1,26 @@
+name: maintainer
+description: An agent that looks after two repositories, a tool and its website.
+model:
+  provider: anthropic
+  id: claude-opus-5-5
+harness:
+  name: claude-code
+repos:
+  - url: https://github.com/example-org/tool.git
+    ref: main
+    path: tool
+  - url: https://github.com/example-org/website.git
+    ref: main
+    path: website
+mcp:
+  - name: tracker
+    url: https://mcp.example.com/mcp
+context:
+  - tool/CLAUDE.md
+files:
+  # v1 sources: a local path (relative to this file) or file://; bucket sources (gs://, bucket://) come later.
+  - src: files/seed-note.md
+    dest: memory/seed-note.md
+secrets:
+  - name: GITHUB_TOKEN
+    ref: secret://gcp/github-token

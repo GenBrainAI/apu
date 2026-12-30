@@ -1,0 +1,9 @@
+name: fixture
+base: cursor
+prompt: {system: Be brief.}
+tools:
+  - {id: read_file}
+  - {id: list_dir}
+  - {id: grep}
+  - {id: glob}
+  - {mcp: github}

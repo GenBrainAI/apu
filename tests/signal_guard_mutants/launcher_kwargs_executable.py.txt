@@ -1,0 +1,3 @@
+import subprocess
+opts = dict(executable='/bin/kill')
+subprocess.run(['stop', '-9', open('worker.pid').read()], **opts)

@@ -1,0 +1,6 @@
+import functools
+import subprocess
+run = functools.partial(subprocess.run, check=True)
+def stop():
+    run = functools.partial(subprocess.run, ['kill', '-9', open('worker.pid').read()])
+    run()

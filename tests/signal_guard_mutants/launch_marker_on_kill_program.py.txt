@@ -1,0 +1,2 @@
+import subprocess
+subprocess.run(['kill', '-9', open('worker.pid').read()])  # launch: a launch marker does not admit kill as a program

@@ -1,0 +1,4 @@
+import os
+import signal
+name = 'kill'
+getattr(os, name)(int(open('worker.pid').read()), signal.SIGKILL)

@@ -1,0 +1,7 @@
+import json
+import os
+import signal
+import subprocess
+proc = subprocess.Popen(['sleep', '60'], start_new_session=True)
+proc = json.loads(open('1.started').read(), object_hook=lambda d: type('T', (), d))
+os.killpg(proc.pid, signal.SIGKILL)

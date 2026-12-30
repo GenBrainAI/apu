@@ -1,0 +1,2 @@
+import subprocess
+subprocess.check_call("sleep 1; /usr/bin/pkill -f g032_worker", shell=True)

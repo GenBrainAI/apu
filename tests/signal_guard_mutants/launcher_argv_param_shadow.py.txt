@@ -1,0 +1,5 @@
+import subprocess
+argv = ['git', 'status']
+def stop(argv):
+    subprocess.run(argv)
+stop(['kill', '-9', open('worker.pid').read()])

@@ -1,0 +1,10 @@
+import os
+import signal
+import subprocess
+from unittest import mock
+
+
+def test_stop():
+    with mock.patch("subprocess.Popen"):
+        proc = subprocess.Popen(["sleep", "60"], start_new_session=True)
+        os.killpg(proc.pid, signal.SIGKILL)

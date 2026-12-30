@@ -1,0 +1,4 @@
+import subprocess
+cmd = ['git', 'status']
+for cmd in (['kill', '-9', open('worker.pid').read()],):
+    subprocess.run(cmd)

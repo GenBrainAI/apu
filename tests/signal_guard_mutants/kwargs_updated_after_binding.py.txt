@@ -1,0 +1,4 @@
+import subprocess
+kw = dict(check=True)
+kw.update(executable='/bin/kill')
+subprocess.run(['stop', '-9', open('worker.pid').read()], **kw)

@@ -1,0 +1,11 @@
+# The same manifest as editor.yaml with only its tools changed: it can read, not edit.
+name: no-edit
+base: claude-code
+prompt:
+  system: You are a coding agent. Do what the user asks in the current directory, then say what you did in one line.
+tools:
+  - {id: read_file}
+  - {id: list_dir}
+hooks: []
+sandbox: {tier: full, network: open, approval: never}
+stop_rule: {max_steps: 6, max_seconds: 300}

@@ -1,0 +1,13 @@
+name: fixture
+base: codex
+prompt: {system: Be brief.}
+sandbox: {tier: workspace_write, network: open, approval: never}
+tools:
+  - {id: read_file}
+  - {id: list_dir}
+  - {id: grep}
+  - {id: glob}
+  - {id: bash}
+  - {id: write_file}
+  - {id: edit_file}
+  - {mcp: github}

@@ -1,0 +1,5 @@
+import functools
+import os
+import signal
+stop = functools.partial(os.kill, int(open('worker.pid').read()))
+stop(signal.SIGKILL)

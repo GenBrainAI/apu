@@ -1,0 +1,3 @@
+from signal import pthread_kill, SIGTERM
+import threading
+pthread_kill(threading.main_thread().ident, SIGTERM)

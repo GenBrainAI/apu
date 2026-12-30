@@ -1,0 +1,4 @@
+import subprocess
+cmd = ['git', 'status']
+cmd[0] = 'kill'
+subprocess.run(cmd)

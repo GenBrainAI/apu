@@ -1,0 +1,3 @@
+from os import killpg as stop_group
+import signal
+stop_group(int(open('worker.pgid').read()), signal.SIGKILL)

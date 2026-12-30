@@ -1,0 +1,9 @@
+What claude_usage_limit.json has to be
+
+The stdout of a real `claude --output-format json` run that met its usage limit, with the reset time and without secrets.
+Do not synthesize or infer a capture. The exact acceptance node is
+tests/test_failure_reasons.py::test_claude_limit_fixture_classified.
+It skips explicitly until the capture is present, then executes a stub Claude
+child through the real supervisor and requires HarnessLimit and retry_after.
+The structured synthetic control is separate and does not replace it.
+Unknown error and non-JSON controls remain in test_failure_reasons.py.

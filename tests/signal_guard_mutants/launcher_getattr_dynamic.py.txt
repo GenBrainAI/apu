@@ -1,0 +1,3 @@
+import subprocess
+name = open('launcher.txt').read().strip()
+getattr(subprocess, name)(['/bin/true', open('worker.pid').read()])

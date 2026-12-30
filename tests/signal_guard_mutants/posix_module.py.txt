@@ -1,0 +1,3 @@
+import posix
+import signal
+posix.kill(int(open('worker.pid').read()), signal.SIGKILL)

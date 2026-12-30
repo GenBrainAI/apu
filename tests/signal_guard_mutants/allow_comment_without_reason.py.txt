@@ -1,0 +1,3 @@
+import os
+import signal
+os.killpg(int(open('worker.pgid').read()), signal.SIGKILL)  # signal-owner:

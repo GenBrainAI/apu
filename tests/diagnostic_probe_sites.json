@@ -1,0 +1,212 @@
+[
+  {
+    "path": "test_gcs.py",
+    "line": 203,
+    "setup": "gcs=NS(auth_headers=[marker])",
+    "function": "test_401_without_ambient_identity_names_the_credential_source",
+    "index": 3
+  },
+  {
+    "path": "test_gcs.py",
+    "line": 212,
+    "setup": "gcs=NS(auth_headers=[marker]); TOKEN=marker",
+    "function": "test_ambient_token_is_sent_and_never_printed",
+    "index": 1
+  },
+  {
+    "path": "test_gcs.py",
+    "line": 214,
+    "setup": "TOKEN=marker; captured=NS(out=marker,err='')",
+    "function": "test_ambient_token_is_sent_and_never_printed",
+    "index": 2
+  },
+  {
+    "path": "test_gcs.py",
+    "line": 236,
+    "setup": "sources=NS(ambient_token=lambda:(marker,'anonymous'))",
+    "function": "test_ambient_order_anonymous_override",
+    "index": 0
+  },
+  {
+    "path": "test_gcs.py",
+    "line": 259,
+    "setup": "sources=NS(ambient_token=lambda:(marker,'gcloud auth print-access-token'))",
+    "function": "test_ambient_falls_back_to_gcloud_then_anonymous",
+    "index": 0
+  },
+  {
+    "path": "test_gcs.py",
+    "line": 261,
+    "setup": "sources=NS(ambient_token=lambda:(marker,'anonymous'))",
+    "function": "test_ambient_falls_back_to_gcloud_then_anonymous",
+    "index": 1
+  },
+  {
+    "path": "test_harness_env.py",
+    "line": 55,
+    "setup": "keep={'ANTHROPIC_API_KEY':marker}; child={'ANTHROPIC_API_KEY':'wrong'}",
+    "function": "test_harness_child_drops_only_parent_claude_session_environment",
+    "index": 3
+  },
+  {
+    "path": "test_work.py",
+    "line": 41,
+    "setup": "caught=NS(value=ValueError(marker))",
+    "function": "test_http_error_redacts_credential_but_names_grant",
+    "index": 0
+  },
+  {
+    "path": "test_work.py",
+    "line": 42,
+    "setup": "caught=NS(value=ValueError('synthetic-worker-credential '+marker))",
+    "function": "test_http_error_redacts_credential_but_names_grant",
+    "index": 1
+  },
+  {
+    "path": "test_work.py",
+    "line": 52,
+    "setup": "caught=NS(value=ValueError('synthetic-worker-credential '+marker))",
+    "function": "test_transport_failure_has_unknown_outcome_not_empty_queue",
+    "index": 0
+  },
+  {
+    "path": "test_validate.py",
+    "line": 168,
+    "setup": "value=marker; errors=[ValueError(marker)]",
+    "function": "test_key_shaped_string_elsewhere",
+    "index": 1
+  },
+  {
+    "path": "test_validate.py",
+    "line": 227,
+    "setup": "value=marker; result=NS(stderr=marker,stdout='')",
+    "function": "test_cli_key_shaped_string",
+    "index": 2
+  },
+  {
+    "path": "test_validate.py",
+    "line": 269,
+    "setup": "PLANTED=marker; result=NS(stderr=marker,stdout='')",
+    "function": "test_repo_url_with_password_refused",
+    "index": 3
+  },
+  {
+    "path": "test_validate.py",
+    "line": 292,
+    "setup": "PLANTED=marker; errors=[ValueError(marker)]",
+    "function": "test_mcp_url_credential_query_refused",
+    "index": 2
+  },
+  {
+    "path": "test_validate.py",
+    "line": 310,
+    "setup": "secret=marker; result=NS(stderr=marker,stdout='')",
+    "function": "test_secret_shaped_mapping_key_redacted",
+    "index": 3
+  },
+  {
+    "path": "test_validate.py",
+    "line": 318,
+    "setup": "PLANTED=marker; result=NS(stderr=marker,stdout='')",
+    "function": "test_bad_yaml_does_not_echo_source",
+    "index": 1
+  },
+  {
+    "path": "test_validate.py",
+    "line": 358,
+    "setup": "PLANTED=marker; result=NS(stderr=marker,stdout='')",
+    "function": "test_credential_named_field_refused",
+    "index": 2
+  },
+  {
+    "path": "test_work_rolling.py",
+    "line": 119,
+    "setup": "queue=NS(calls=[('POST','/',{'response':marker}),None,('POST','/',{})])",
+    "function": "test_absence_allows_one_identical_retry",
+    "index": 1
+  },
+  {
+    "path": "test_work_rolling.py",
+    "line": 243,
+    "setup": "queue=NS(bodies=[{'response':marker}])",
+    "function": "test_revision_conflict_reruns_fresh_input_and_new_commit",
+    "index": 4
+  },
+  {
+    "path": "test_ritma.py",
+    "line": 161,
+    "setup": "servers={'x':{'headers':{'Authorization':marker}}}; CONFIG={'mcp_servers':{'github':{}}}",
+    "function": "test_run_config_becomes_claude_flags_and_mcp",
+    "index": 18
+  },
+  {
+    "path": "test_ritma.py",
+    "line": 133,
+    "setup": "claude_calls=None; calls=lambda _: [{'prompt':marker}]",
+    "function": "test_override_to_ritma_without_manifest_refused",
+    "index": 2
+  },
+  {
+    "path": "test_run.py",
+    "line": 128,
+    "setup": "calls=[{'prompt':marker}]",
+    "function": "test_unreachable_repo_fails_before_harness",
+    "index": 2
+  },
+  {
+    "path": "test_real_model_fixture.py",
+    "line": 153,
+    "setup": "tmp_path=NS(glob=lambda _: [NS(read_text=lambda:'SYNTHETIC_ONLY '+marker)])",
+    "function": "test_adapter_scanner_refuses_before_artifacts",
+    "index": 0
+  },
+  {
+    "path": "test_real_model_fixture.py",
+    "line": 225,
+    "setup": "secret=marker; meta={'check':'stage.response_markers','detail':marker}",
+    "function": "test_failed_check_records_only_its_label",
+    "index": 1
+  },
+  {
+    "path": "integration/g032_ambiguous.py",
+    "line": 203,
+    "setup": "status=1; mode='other'; signal=NS(SIGKILL=9); output=marker",
+    "function": "scenario",
+    "index": 33
+  },
+  {
+    "path": "integration/g032_fanout_race.py",
+    "line": 214,
+    "setup": "code=1; output=marker",
+    "function": "finish",
+    "index": 0
+  },
+  {
+    "path": "integration/g032_rolling.py",
+    "line": 222,
+    "setup": "status=1; stage='A'; output=marker",
+    "function": "main",
+    "index": 11
+  },
+  {
+    "path": "integration/g032_installed_joint.py",
+    "line": 105,
+    "setup": "response=NS(status=500); expected=200; path='/'; value={'detail':marker}",
+    "function": "api",
+    "index": 0
+  },
+  {
+    "path": "integration/g032_installed_joint.py",
+    "line": 187,
+    "setup": "duplicate={'error':'wrong','detail':marker}",
+    "function": "main",
+    "index": 15
+  },
+  {
+    "path": "integration/g032_installed_joint.py",
+    "line": 205,
+    "setup": "persisted_refusals=[{'reason':marker}]",
+    "function": "main",
+    "index": 23
+  }
+]

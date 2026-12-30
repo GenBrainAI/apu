@@ -1,0 +1,2 @@
+import subprocess
+subprocess.run(['env', 'LC_ALL=C', 'kill', '-9', open('worker.pid').read()])

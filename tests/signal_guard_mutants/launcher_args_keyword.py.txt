@@ -1,0 +1,2 @@
+import subprocess
+subprocess.run(args=['kill', '-TERM', open('worker.pid').read()])

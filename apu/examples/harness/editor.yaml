@@ -1,0 +1,13 @@
+# A Ritma manifest that may edit files. no-edit.yaml is the same manifest without the edit tools.
+name: editor
+base: claude-code
+prompt:
+  system: You are a coding agent. Do what the user asks in the current directory, then say what you did in one line.
+tools:
+  - {id: read_file}
+  - {id: list_dir}
+  - {id: edit_file}
+  - {id: write_file}
+hooks: []
+sandbox: {tier: full, network: open, approval: never}
+stop_rule: {max_steps: 6, max_seconds: 300}

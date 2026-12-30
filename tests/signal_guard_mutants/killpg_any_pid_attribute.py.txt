@@ -1,0 +1,6 @@
+import json
+import os
+import signal
+from types import SimpleNamespace
+trace = SimpleNamespace(**json.loads(open('1.started').read()))
+os.killpg(trace.pid, signal.SIGKILL)

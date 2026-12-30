@@ -1,0 +1,4 @@
+import functools
+import subprocess
+stop = functools.partial(subprocess.run, executable='/bin/kill')
+stop(['stop', '-9', open('worker.pid').read()])

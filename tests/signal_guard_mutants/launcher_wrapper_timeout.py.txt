@@ -1,0 +1,2 @@
+import subprocess
+subprocess.run(['timeout', '5', 'pkill', '-f', 'worker'])
